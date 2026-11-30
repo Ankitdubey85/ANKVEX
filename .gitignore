@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.env
+ankvex.db
+uploads/*
+!uploads/.gitkeep
